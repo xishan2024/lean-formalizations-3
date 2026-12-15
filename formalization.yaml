@@ -26,7 +26,7 @@ sources:
   - title: No least class of operations for reversible entanglement manipulation
     authors: ["Yu-Xuan Zhang"]
     id: "doi:10.5281/zenodo.25183300"
-    type: technical-note
+    type: other
     location: "https://doi.org/10.5281/zenodo.25183300"
     relationship: formalizes
     note: "Theorem 1."
@@ -43,7 +43,7 @@ automation:
     - method: agent
       models: []
       framework: ChatGPT
-      tool_setup: Lean and Mathlib with AI-assisted proof development and checking.
+      tool_setup: The formalization used Lean and Mathlib. AI’s role was to help translate the source material into Lean. The maintainer personally checked the resulting code.
       cost:
         wall_time: not tracked
         spend_usd: not tracked
